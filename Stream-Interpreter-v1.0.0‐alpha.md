@@ -3,6 +3,7 @@
 **INFORMATION:**
 * Released 3/23/2025
 * Pre Release (Do not use for major projects)
+* This language only allows you to download source code as of now
 
 **NOTICES:**
 * Minimal type less features (use types as much as possible while using this model)
