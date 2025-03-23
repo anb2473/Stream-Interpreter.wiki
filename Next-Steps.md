@@ -12,4 +12,15 @@
 * v1.1.0: Enhanced support for type-less programming.
 * v1.2.0: Improved cross-language programming features.
 
+### Current Developments
+
+| Project         | Status                                 |
+|-----------------|----------------------------------------|
+| Stream v1.1.0   | Being built                            |
+| C Compilation   | Backlogged                             |
+| v1.2.0          | Backlogged                             |
+| Installers      | Backlogged (Will be fast to implement) |
+| Stream IDE      | In Planning                            |
+| Web Integration | Conceptual                             |
+
 If you have any other additional requests, please email us at streamissues@gmail.com, or send your ideas in the Issues section.
