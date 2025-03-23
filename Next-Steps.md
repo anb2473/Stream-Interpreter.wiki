@@ -9,5 +9,7 @@
 
 ### Next Releases
 
-* v1.1.0: new features for type less programming
-* v1.2.0: new features for efficie
+* v1.1.0: Enhanced support for type-less programming.
+* v1.2.0: Improved cross-language programming features.
+
+Go to our `README.md` to get more details.
