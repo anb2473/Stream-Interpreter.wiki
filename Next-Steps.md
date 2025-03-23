@@ -12,4 +12,4 @@
 * v1.1.0: Enhanced support for type-less programming.
 * v1.2.0: Improved cross-language programming features.
 
-Go to our `README.md` to get more details.
+If you have any other additional requests, please email us at streamissues@gmail.com, or send your ideas in the Issues section.
