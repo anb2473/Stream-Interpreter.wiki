@@ -4,6 +4,13 @@
 * Released 3/23/2025
 * Pre Release (Do not use for major projects)
 
+**NOTICES:**
+* Minimal type less features (use types as much as possible while using this model)
+* Limited cross language features
+* No compilation, this model only contains an interpreter
+* No garbage collection, manually destroy objects with the `!` operator
+* While statements only take Boolean variables
+
 ## Install Information
 1.  **Install Python:** Download and install Python from (python.org/downloads).
 2.  **Locate Compiler and Interpreter:** Find the `compiler.py` and `interpreter.py` files within the cloned repository.
