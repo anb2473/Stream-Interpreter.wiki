@@ -44,7 +44,7 @@
 * **Important:** Remember to use `"` marks.
 * **Note:** The `[RETURN_TYPE]` specifies the expected return type (e.g., `int`, `str`). The `{}` represents JSON parameters, which are typically empty for basic execution.
 
-## Simplified Commands (Windows PowerShell ONLY)
+### Simplified Commands (Windows PowerShell ONLY)
 
 To make this easier on Windows, you can add functions to your PowerShell profile:
 
