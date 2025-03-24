@@ -2,7 +2,7 @@
 
 **NOTE:** Some legacy languages may not have all of these features. Please read the information in your versions wiki for more details about the specific features your model has.
 
-# COMMENTS
+## COMMENTS
 
 * You can write full line comments as follows:
 ```python
@@ -17,7 +17,7 @@ let x: int = 0 # My comment
 let x: int = 0 # My comment; let y: int = 1; # My second comment
 ```
 
-# DECLARE VARIABLES
+## DECLARE VARIABLES
 
 * You can declare variables as follows:
 ```python
@@ -91,6 +91,19 @@ elif x == 13 {
 else {
 
 }
+```
+
+## WHILE STATEMENTS
+
+* You can declare a while statements as follows:
+```python
+x = 0
+check = if x == 3
+while check {
+   x = x + 1
+   check = if x == 3
+}
+# Returns 3
 ```
 
 ## FUNCTIONS
