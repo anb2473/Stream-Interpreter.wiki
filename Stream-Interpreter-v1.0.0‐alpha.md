@@ -1,5 +1,7 @@
 # Stream Interpreter v1.0.0-alpha
 
+**IMPORTANT NOTICE:** This version is no longer supported and being monitored for patches and vulnerabilities. If you are currently using this version, please consider moving to a more recent model in the v1 line up. (all v1 models are backwards compatible) Read our `SECURITY.md` file for more information on all models which are currently being maintained.
+
 **INFORMATION:**
 * Released 3/23/2025
 * Pre Release (Do not use for major projects)
