@@ -65,14 +65,14 @@ return 1
 * You can execute operations on variables as follows:
 ```python
 x = 1
-x = x + 1  # Returns 2 (Addition)
-x = x - 1  # Returns 1 (Subtraction)
-x = x * 4  # Returns 4 (Multiplication)
-x = x / 2  # Returns 2 (Division)
-x = x ** 3 # Returns 8 (Powers)
-x = x // 3 # Returns 2 (Roots)
-x = x % 1  # Returns 0 (remainder)
-x = x + 0.5 > # Returns 0 (floor)
+x = x + 1       # Returns 2 (Addition)
+x = x - 1       # Returns 1 (Subtraction)
+x = x * 4       # Returns 4 (Multiplication)
+x = x / 2       # Returns 2 (Division)
+x = x ** 3      # Returns 8 (Powers)
+x = x // 3      # Returns 2 (Roots)
+x = x % 1       # Returns 0 (remainder)
+x = x + 0.5 ~   # Returns 0 (floor)
 
 let my_dict:dict>int>char = {1: 'a', 2: 'b'}
 y = my_dict | {3: 'c'}:dict>int>char  # Returns {1: 'a', 2: 'b', 3: 'c'} (Merge objects)
