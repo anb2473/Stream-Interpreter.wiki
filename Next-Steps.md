@@ -9,7 +9,6 @@
 
 ### Next Releases
 
-* v1.2.0: Improved type less features.
 * v1.3.0: new cross language support for Python.
 * v1.4.0: new cross language support for C.
 * v1.5.0: new cross language support for Java.
@@ -22,8 +21,9 @@
 | v1.0.0-alpha    | Completed                              |
 | v1.0.0          | Completed                              |
 | v1.1.0          | Completed                              |
+| v1.2.0          | Completed                              |
 | C Compilation   | Backlogged                             |
-| v1.2.0 - v1.6.0 | Backlogged                             |
+| v1.3.0 - v1.6.0 | Backlogged                             |
 | Installers      | Backlogged (Will be fast to implement) |
 | Stream IDE      | In Planning                            |
 | Web Integration | Conceptual                             |
