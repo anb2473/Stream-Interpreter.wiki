@@ -38,17 +38,17 @@ conditional_2 = true
 ```
 * However, the language also provides several higher level types:
 ```python
-let my_list:list>int = [1, 2, 3]
-let my_dict:dict>int>char = {1: 'a', 2: 'b'}
+let my_list = [1, 2, 3]
+let my_dict = {1: 'a', 2: 'b'}
 ```
 
 ## OBJECT ATTRIBUTES
 
 * You can access attributes of an object as follows:
 ```python
-let my_list:list>int = [1, 2, 3]
+let my_list = [1, 2, 3]
 x = my_list.1:int  # Returns 2
-let my_dict:dict>int>char = {1: 'a', 2: 'b'}
+let my_dict = {1: 'a', 2: 'b'}
 y = my_list.2:int  # Returns 'b'
 ```
 
