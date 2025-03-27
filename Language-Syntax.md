@@ -10,11 +10,11 @@
 ```
 * You can also write comments after statements:
 ```python
-let x: int = 0 # My comment
+x = 0 # My comment
 ```
 * Or, you can write comments in between multiple statements:
 ```python
-let x: int = 0 # My comment; let y: int = 1; # My second comment
+x = 0 # My comment; y = 1; # My second comment
 ```
 
 ## DECLARE VARIABLES
@@ -38,18 +38,18 @@ conditional_2 = true
 ```
 * However, the language also provides several higher level types:
 ```python
-let my_list = [1, 2, 3]
-let my_dict = {1: 'a', 2: 'b'}
+let my_list = [1, 2, 3]           # list>int
+let my_dict = {1: 'a', 2: 'b'}    # dict>int>char
 ```
 
 ## OBJECT ATTRIBUTES
 
 * You can access attributes of an object as follows:
 ```python
-let my_list = [1, 2, 3]
-x = my_list.1:int  # Returns 2
-let my_dict = {1: 'a', 2: 'b'}
-y = my_list.2:int  # Returns 'b'
+my_list = [1, 2, 3]
+x = my_list.1        # Returns 2
+my_dict = {1: 'a', 2: 'b'}
+y = my_list.2        # Returns 'b'
 ```
 
 ## RETURN STATEMENTS
