@@ -27,6 +27,7 @@
 | v2.0.0          | Completed                              |
 | v2.0.1          | Completed                              |
 | v2.0.2          | Completed                              |
+| v2.1.0          | Completed                              |
 | v3.0.0          | Active                                 |
 | v4.0.0          | Backlogged                             |
 | v5.0.0          | Backlogged                             |
